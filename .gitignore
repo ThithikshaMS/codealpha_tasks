@@ -1,4 +1,18 @@
-**/venv/
+# Python cache
 **/__pycache__/
+*.py[cod]
+
+# Virtual environments
+**/venv/
+**/.venv/
+
+# Jupyter
 **/.ipynb_checkpoints/
-*.pyc
+
+# Intermediate processed datasets
+Speech_Emotion_Recognition/dataset/processed/
+Speech_Emotion_Recognition/experiments/data/
+
+# Temporary files
+*.log
+*.tmp
