@@ -1,0 +1,130 @@
+{
+  "config_hash": "787d06c5c0fb945a",
+  "selection_criterion": "val_macro_f1 (tie-break: val_acc)",
+  "models": [
+    {
+      "model_key": "rbf_svm",
+      "model_name": "RBF-SVM (MFCC-20+\u0394+\u0394\u0394 stats)",
+      "feature_set": "mfcc20_delta",
+      "params_count": 902,
+      "best_hyperparams": {
+        "C": 5.0,
+        "gamma": "0.001",
+        "class_weight": "balanced"
+      },
+      "train_acc": 0.9552,
+      "val_metrics": {
+        "accuracy": 0.4542,
+        "balanced_accuracy": 0.4414,
+        "macro_f1": 0.4259,
+        "weighted_f1": 0.4382,
+        "per_class_recall": {
+          "neutral": 0.25,
+          "calm": 0.75,
+          "happy": 0.1875,
+          "sad": 0.3125,
+          "angry": 0.625,
+          "fearful": 0.5312,
+          "disgust": 0.6875,
+          "surprised": 0.1875
+        },
+        "classification_report": "              precision    recall  f1-score   support\n\n     neutral       0.24      0.25      0.24        16\n        calm       0.51      0.75      0.61        32\n       happy       0.35      0.19      0.24        32\n         sad       0.29      0.31      0.30        32\n       angry       0.65      0.62      0.63        32\n     fearful       0.38      0.53      0.44        32\n     disgust       0.69      0.69      0.69        32\n   surprised       0.38      0.19      0.25        32\n\n    accuracy                           0.45       240\n   macro avg       0.43      0.44      0.43       240\nweighted avg       0.45      0.45      0.44       240\n"
+      },
+      "mask_invariance_max_diff": 0.0,
+      "train_time_sec": 9.83,
+      "model_path": "C:\\Users\\LENOVO\\Speech_Emotion_Recognition\\experiments\\stage2\\rbf_svm.joblib"
+    },
+    {
+      "model_key": "logmel_cnn",
+      "model_name": "Log-Mel CNN (Masked)",
+      "feature_set": "log_mel_64",
+      "params_count": 41112,
+      "best_epoch": 33,
+      "epochs_ran": 44,
+      "train_loss": 1.7042,
+      "train_acc": 0.3344,
+      "val_loss": 1.7331,
+      "class_weight": "balanced",
+      "val_metrics": {
+        "accuracy": 0.3583,
+        "balanced_accuracy": 0.3555,
+        "macro_f1": 0.3002,
+        "weighted_f1": 0.3054,
+        "per_class_recall": {
+          "neutral": 0.3125,
+          "calm": 0.8438,
+          "happy": 0.0,
+          "sad": 0.0,
+          "angry": 0.4688,
+          "fearful": 0.3438,
+          "disgust": 0.3125,
+          "surprised": 0.5625
+        },
+        "classification_report": "              precision    recall  f1-score   support\n\n     neutral       0.17      0.31      0.22        16\n        calm       0.40      0.84      0.54        32\n       happy       0.00      0.00      0.00        32\n         sad       0.00      0.00      0.00        32\n       angry       0.58      0.47      0.52        32\n     fearful       0.33      0.34      0.34        32\n     disgust       0.53      0.31      0.39        32\n   surprised       0.30      0.56      0.39        32\n\n    accuracy                           0.36       240\n   macro avg       0.29      0.36      0.30       240\nweighted avg       0.30      0.36      0.31       240\n"
+      },
+      "mask_invariance_max_diff": 0.0,
+      "train_time_sec": 737.45,
+      "model_path": "C:\\Users\\LENOVO\\Speech_Emotion_Recognition\\experiments\\stage2\\logmel_cnn.keras"
+    },
+    {
+      "model_key": "cnn_bigru_attn",
+      "model_name": "CNN-BiGRU + Attention (Masked)",
+      "feature_set": "log_mel_64",
+      "params_count": 59224,
+      "best_epoch": 14,
+      "epochs_ran": 25,
+      "train_loss": 1.757,
+      "train_acc": 0.3,
+      "val_loss": 1.7974,
+      "class_weight": "balanced",
+      "val_metrics": {
+        "accuracy": 0.3167,
+        "balanced_accuracy": 0.3086,
+        "macro_f1": 0.2319,
+        "weighted_f1": 0.2356,
+        "per_class_recall": {
+          "neutral": 0.1875,
+          "calm": 0.75,
+          "happy": 0.0,
+          "sad": 0.0,
+          "angry": 0.5,
+          "fearful": 0.0,
+          "disgust": 0.4375,
+          "surprised": 0.5938
+        },
+        "classification_report": "              precision    recall  f1-score   support\n\n     neutral       0.17      0.19      0.18        16\n        calm       0.42      0.75      0.54        32\n       happy       0.00      0.00      0.00        32\n         sad       0.00      0.00      0.00        32\n       angry       0.39      0.50      0.44        32\n     fearful       0.00      0.00      0.00        32\n     disgust       0.29      0.44      0.35        32\n   surprised       0.25      0.59      0.36        32\n\n    accuracy                           0.32       240\n   macro avg       0.19      0.31      0.23       240\nweighted avg       0.19      0.32      0.24       240\n"
+      },
+      "mask_invariance_max_diff": 0.0,
+      "train_time_sec": 509.28,
+      "model_path": "C:\\Users\\LENOVO\\Speech_Emotion_Recognition\\experiments\\stage2\\cnn_bigru_attn.keras"
+    }
+  ],
+  "selected_model_key": "rbf_svm",
+  "selected_model_path": "C:\\Users\\LENOVO\\Speech_Emotion_Recognition\\models\\stage2_best_rbf_svm.joblib",
+  "final_test_evaluation": {
+    "test_actors": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "n_test_samples": 240,
+    "metrics": {
+      "accuracy": 0.4958,
+      "balanced_accuracy": 0.5117,
+      "macro_f1": 0.4779,
+      "weighted_f1": 0.4817,
+      "per_class_recall": {
+        "neutral": 0.75,
+        "calm": 0.4688,
+        "happy": 0.375,
+        "sad": 0.125,
+        "angry": 0.75,
+        "fearful": 0.3125,
+        "disgust": 0.625,
+        "surprised": 0.6875
+      },
+      "classification_report": "              precision    recall  f1-score   support\n\n     neutral       0.29      0.75      0.42        16\n        calm       0.65      0.47      0.55        32\n       happy       0.34      0.38      0.36        32\n         sad       0.40      0.12      0.19        32\n       angry       0.53      0.75      0.62        32\n     fearful       0.71      0.31      0.43        32\n     disgust       0.48      0.62      0.54        32\n   surprised       0.73      0.69      0.71        32\n\n    accuracy                           0.50       240\n   macro avg       0.52      0.51      0.48       240\nweighted avg       0.53      0.50      0.48       240\n"
+    }
+  }
+}

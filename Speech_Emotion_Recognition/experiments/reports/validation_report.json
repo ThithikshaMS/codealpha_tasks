@@ -1,0 +1,206 @@
+{
+  "config_hash": "787d06c5c0fb945a",
+  "feature_sets": {
+    "log_mel_64": {
+      "dev": {
+        "n_samples": 1200,
+        "shape": [
+          1200,
+          64,
+          511,
+          1
+        ],
+        "actors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "gender_counts": {
+          "M": 10,
+          "F": 10
+        },
+        "class_counts": {
+          "neutral": 80,
+          "calm": 160,
+          "happy": 160,
+          "sad": 160,
+          "angry": 160,
+          "fearful": 160,
+          "disgust": 160,
+          "surprised": 160
+        },
+        "max_abs_padding": 0.0,
+        "frame_len_min": 130,
+        "frame_len_max": 440,
+        "truncated_count": 0,
+        "fallback_count": 0
+      },
+      "test_locked_integrity_only": {
+        "n_samples": 240,
+        "shape": [
+          240,
+          64,
+          511,
+          1
+        ],
+        "actors": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "gender_counts": {
+          "M": 2,
+          "F": 2
+        },
+        "class_counts": {
+          "neutral": 16,
+          "calm": 32,
+          "happy": 32,
+          "sad": 32,
+          "angry": 32,
+          "fearful": 32,
+          "disgust": 32,
+          "surprised": 32
+        },
+        "max_abs_padding": 0.0,
+        "frame_len_min": 139,
+        "frame_len_max": 354,
+        "truncated_count": 0,
+        "fallback_count": 0
+      },
+      "train_normalized_stats": {
+        "log_mel_db": {
+          "train_mean": 0.0,
+          "train_std": 1.0,
+          "train_min": -3.443,
+          "train_max": 3.703
+        }
+      }
+    },
+    "mfcc20_delta": {
+      "dev": {
+        "n_samples": 1200,
+        "shape": [
+          1200,
+          20,
+          511,
+          3
+        ],
+        "actors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "gender_counts": {
+          "M": 10,
+          "F": 10
+        },
+        "class_counts": {
+          "neutral": 80,
+          "calm": 160,
+          "happy": 160,
+          "sad": 160,
+          "angry": 160,
+          "fearful": 160,
+          "disgust": 160,
+          "surprised": 160
+        },
+        "max_abs_padding": 0.0,
+        "frame_len_min": 130,
+        "frame_len_max": 440,
+        "truncated_count": 0,
+        "fallback_count": 0
+      },
+      "test_locked_integrity_only": {
+        "n_samples": 240,
+        "shape": [
+          240,
+          20,
+          511,
+          3
+        ],
+        "actors": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "gender_counts": {
+          "M": 2,
+          "F": 2
+        },
+        "class_counts": {
+          "neutral": 16,
+          "calm": 32,
+          "happy": 32,
+          "sad": 32,
+          "angry": 32,
+          "fearful": 32,
+          "disgust": 32,
+          "surprised": 32
+        },
+        "max_abs_padding": 0.0,
+        "frame_len_min": 139,
+        "frame_len_max": 354,
+        "truncated_count": 0,
+        "fallback_count": 0
+      },
+      "train_normalized_stats": {
+        "mfcc": {
+          "train_mean": -0.0,
+          "train_std": 1.0,
+          "train_min": -5.689,
+          "train_max": 7.518
+        },
+        "delta": {
+          "train_mean": 0.0,
+          "train_std": 1.0,
+          "train_min": -10.825,
+          "train_max": 8.098
+        },
+        "delta_delta": {
+          "train_mean": -0.0,
+          "train_std": 1.0,
+          "train_min": -8.954,
+          "train_max": 7.907
+        }
+      }
+    }
+  },
+  "all_passed": true
+}

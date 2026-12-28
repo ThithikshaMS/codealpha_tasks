@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+     neutral       0.17      0.19      0.18        16
+        calm       0.42      0.75      0.54        32
+       happy       0.00      0.00      0.00        32
+         sad       0.00      0.00      0.00        32
+       angry       0.39      0.50      0.44        32
+     fearful       0.00      0.00      0.00        32
+     disgust       0.29      0.44      0.35        32
+   surprised       0.25      0.59      0.36        32
+
+    accuracy                           0.32       240
+   macro avg       0.19      0.31      0.23       240
+weighted avg       0.19      0.32      0.24       240
