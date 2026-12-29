@@ -11,7 +11,9 @@
 
 # Intermediate processed datasets
 Speech_Emotion_Recognition/dataset/processed/
-Speech_Emotion_Recognition/experiments/data/
+Speech_Emotion_Recognition/experiments/data/*
+
+!Speech_Emotion_Recognition/experiments/data/norm_stats_mfcc20_delta.npz
 
 # Temporary files
 *.log
