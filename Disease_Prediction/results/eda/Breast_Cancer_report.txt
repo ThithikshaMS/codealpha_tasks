@@ -1,0 +1,96 @@
+DATASET REPORT: Breast_Cancer
+==================================================
+
+Dimensions: (569, 33)
+
+Column Information:
+id                           int64
+diagnosis                      str
+radius_mean                float64
+texture_mean               float64
+perimeter_mean             float64
+area_mean                  float64
+smoothness_mean            float64
+compactness_mean           float64
+concavity_mean             float64
+concave_points_mean        float64
+symmetry_mean              float64
+fractal_dimension_mean     float64
+radius_se                  float64
+texture_se                 float64
+perimeter_se               float64
+area_se                    float64
+smoothness_se              float64
+compactness_se             float64
+concavity_se               float64
+concave_points_se          float64
+symmetry_se                float64
+fractal_dimension_se       float64
+radius_worst               float64
+texture_worst              float64
+perimeter_worst            float64
+area_worst                 float64
+smoothness_worst           float64
+compactness_worst          float64
+concavity_worst            float64
+concave_points_worst       float64
+symmetry_worst             float64
+fractal_dimension_worst    float64
+target                       int64
+dtype: object
+
+Missing Values:
+id                         0
+diagnosis                  0
+radius_mean                0
+texture_mean               0
+perimeter_mean             0
+area_mean                  0
+smoothness_mean            0
+compactness_mean           0
+concavity_mean             0
+concave_points_mean        0
+symmetry_mean              0
+fractal_dimension_mean     0
+radius_se                  0
+texture_se                 0
+perimeter_se               0
+area_se                    0
+smoothness_se              0
+compactness_se             0
+concavity_se               0
+concave_points_se          0
+symmetry_se                0
+fractal_dimension_se       0
+radius_worst               0
+texture_worst              0
+perimeter_worst            0
+area_worst                 0
+smoothness_worst           0
+compactness_worst          0
+concavity_worst            0
+concave_points_worst       0
+symmetry_worst             0
+fractal_dimension_worst    0
+target                     0
+dtype: int64
+
+Duplicate Records:
+0
+
+Statistical Summary:
+                  id diagnosis  ...  fractal_dimension_worst      target
+count   5.690000e+02       569  ...               569.000000  569.000000
+unique           NaN         2  ...                      NaN         NaN
+top              NaN         B  ...                      NaN         NaN
+freq             NaN       357  ...                      NaN         NaN
+mean    3.037183e+07       NaN  ...                 0.083946    0.372583
+std     1.250206e+08       NaN  ...                 0.018061    0.483918
+min     8.670000e+03       NaN  ...                 0.055040    0.000000
+25%     8.692180e+05       NaN  ...                 0.071460    0.000000
+50%     9.060240e+05       NaN  ...                 0.080040    0.000000
+75%     8.813129e+06       NaN  ...                 0.092080    1.000000
+max     9.113205e+08       NaN  ...                 0.207500    1.000000
+
+[11 rows x 33 columns]
+

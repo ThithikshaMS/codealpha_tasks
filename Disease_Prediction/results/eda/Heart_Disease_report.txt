@@ -1,0 +1,57 @@
+DATASET REPORT: Heart_Disease
+==================================================
+
+Dimensions: (303, 15)
+
+Column Information:
+age         float64
+sex         float64
+cp          float64
+trestbps    float64
+chol        float64
+fbs         float64
+restecg     float64
+thalach     float64
+exang       float64
+oldpeak     float64
+slope       float64
+ca          float64
+thal        float64
+num           int64
+target        int64
+dtype: object
+
+Missing Values:
+age         0
+sex         0
+cp          0
+trestbps    0
+chol        0
+fbs         0
+restecg     0
+thalach     0
+exang       0
+oldpeak     0
+slope       0
+ca          4
+thal        2
+num         0
+target      0
+dtype: int64
+
+Duplicate Records:
+0
+
+Statistical Summary:
+              age         sex          cp  ...        thal         num      target
+count  303.000000  303.000000  303.000000  ...  301.000000  303.000000  303.000000
+mean    54.438944    0.679868    3.158416  ...    4.734219    0.937294    0.458746
+std      9.038662    0.467299    0.960126  ...    1.939706    1.228536    0.499120
+min     29.000000    0.000000    1.000000  ...    3.000000    0.000000    0.000000
+25%     48.000000    0.000000    3.000000  ...    3.000000    0.000000    0.000000
+50%     56.000000    1.000000    3.000000  ...    3.000000    0.000000    0.000000
+75%     61.000000    1.000000    4.000000  ...    7.000000    2.000000    1.000000
+max     77.000000    1.000000    4.000000  ...    7.000000    4.000000    1.000000
+
+[8 rows x 15 columns]
+

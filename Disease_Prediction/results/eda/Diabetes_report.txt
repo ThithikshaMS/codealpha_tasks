@@ -1,0 +1,45 @@
+DATASET REPORT: Diabetes
+==================================================
+
+Dimensions: (768, 9)
+
+Column Information:
+Pregnancies                   int64
+Glucose                       int64
+BloodPressure                 int64
+SkinThickness                 int64
+Insulin                       int64
+BMI                         float64
+DiabetesPedigreeFunction    float64
+Age                           int64
+Outcome                       int64
+dtype: object
+
+Missing Values:
+Pregnancies                 0
+Glucose                     0
+BloodPressure               0
+SkinThickness               0
+Insulin                     0
+BMI                         0
+DiabetesPedigreeFunction    0
+Age                         0
+Outcome                     0
+dtype: int64
+
+Duplicate Records:
+0
+
+Statistical Summary:
+       Pregnancies     Glucose  ...         Age     Outcome
+count   768.000000  768.000000  ...  768.000000  768.000000
+mean      3.845052  120.894531  ...   33.240885    0.348958
+std       3.369578   31.972618  ...   11.760232    0.476951
+min       0.000000    0.000000  ...   21.000000    0.000000
+25%       1.000000   99.000000  ...   24.000000    0.000000
+50%       3.000000  117.000000  ...   29.000000    0.000000
+75%       6.000000  140.250000  ...   41.000000    1.000000
+max      17.000000  199.000000  ...   81.000000    1.000000
+
+[8 rows x 9 columns]
+
